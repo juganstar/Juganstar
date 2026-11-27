@@ -1,38 +1,60 @@
-# 👋 Hey, I’m Valdemar
+# Hi, I'm Valdemar
 
-I'm a backend developer focused on building real-world, user-focused products — clean, secure, and ready for production.  
-Currently working on **ResQSignal**, an emergency alert platform built with Django, React, Docker, Stripe, and Twilio.
+**Business Process Automation · Systems Integration · Process Improvement**
 
----
+I combine over a decade of industrial operations experience with hands-on development of automation and business systems. I enjoy breaking down complex processes, identifying inefficiencies and translating business requirements into reliable technical solutions.
 
-## 🛠️ Tech Stack
+Based in Portugal. Open to opportunities in automation, systems integration, business analysis and technical consulting.
 
-- **Backend:** Django, Django REST Framework, PostgreSQL  
-- **Frontend:** React, Tailwind CSS  
-- **Auth:** JWT, Allauth, Oauth2  
-- **Infrastructure:** Docker, Render, Netlify  
-- **Integrations:** Stripe (billing), Twilio (SMS), SendGrid (email)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valdemar-santos-0431a0364/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Engineering%20Showcase-24292F?logo=github&logoColor=white)](https://github.com/juganstar/clinic-automation-showcase)
 
----
+## Current focus
 
-## 🚨 Featured Project: ResQSignal
+- Business process analysis and workflow automation
+- API integrations, webhooks and data synchronization
+- PostgreSQL-backed business logic and state management
+- Modular system design, idempotency and failure recovery
+- Integration testing, troubleshooting and AI-assisted development
 
-🌍 [resqsignal.com](https://resqsignal.com)  
-📦 [GitHub Repo](https://github.com/juganstar/ResQSignal)
+## Featured project — Clinic Automation Platform
 
-An emergency alert platform that lets users instantly notify their trusted contacts via SMS and GPS — even if the user is offline.  
-Built from scratch with Dockerized backend + frontend, real payment system, secure authentication, and multilingual support.
+[**Explore the engineering portfolio →**](https://github.com/juganstar/clinic-automation-showcase)
 
-> 🔐 Want to test the Premium alert feature? Reach out and I’ll activate access for you.
+An independent, multi-tenant automation platform for private healthcare practices, currently in development and pilot preparation.
 
----
+The project uses n8n for orchestration and PostgreSQL through Supabase for operational state, business rules and persistent job processing. The public showcase documents architectural decisions, reliability challenges and validation strategy without exposing proprietary implementation or patient data.
 
-## 📫 Contact
+| Engineering case study | Focus |
+|---|---|
+| [Multi-tenant architecture](https://github.com/juganstar/clinic-automation-showcase/blob/main/case-studies/02-multi-tenancy.md) | Data isolation and reusable components |
+| [Idempotent processing](https://github.com/juganstar/clinic-automation-showcase/blob/main/case-studies/01-idempotency.md) | Duplicate prevention and data integrity |
+| [Reliable job processing](https://github.com/juganstar/clinic-automation-showcase/blob/main/case-studies/03-reliability.md) | Concurrency and failure recovery |
 
-- 📧 valdemarnoivo@gmail.com  
-- 💼 [LinkedIn](https://www.linkedin.com/in/valdemar-santos)  
-- 🐙 [GitHub](https://github.com/juganstar)
+## Technologies
 
----
+![n8n](https://img.shields.io/badge/n8n-Workflow%20Automation-EA4B71?logo=n8n&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-Thanks for stopping by 👊
+| Area | Tools and experience |
+|---|---|
+| Automation | n8n, Make, scheduled and event-driven workflows |
+| Data | SQL, PostgreSQL, Supabase |
+| Integration | REST APIs, webhooks, OAuth |
+| Development | Python, JavaScript, Django, AI-assisted implementation |
+| Infrastructure | Docker, development environments |
+
+## Previous development projects
+
+- [**ResQSignal**](https://github.com/juganstar/ResQSignal) — Full-stack emergency alert project exploring authentication, external communication services and location-based notifications.
+- Earlier web application development with Django, Django REST Framework and React.
+
+These projects form part of my technical journey from web development towards business automation and systems integration.
+
+## Let's connect
+
+I am interested in opportunities where technology, operational experience and analytical thinking can improve real business processes.
+
+[LinkedIn](https://www.linkedin.com/in/valdemar-santos-0431a0364/) · [Engineering portfolio](https://github.com/juganstar/clinic-automation-showcase)
